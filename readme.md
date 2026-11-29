@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [StorePolicyCheck MCP](https://github.com/woodfuturebj-boop/storepolicycheck-mcp) - Open-source MCP server and CLI utility to audit public Shopify storefronts against Google Merchant Center policy, structured data, and product image rules.
 
 ## Community
 
