@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [Storefront Regression Lab](https://github.com/vicatnight/storefront-regression-lab) - Reproducible Node.js examples for pinned Dawn cart failure feedback and quantity-save behavior, with source-level tests and evidence limits.
 
 ## Community
 
