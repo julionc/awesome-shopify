@@ -287,6 +287,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### Utilities
 
+- [Shopify Policy Generator](https://github.com/weiyi88/shopify-policy-generator) - Open-source Next.js app that generates privacy policy, terms of service, refund and shipping policy pages for Shopify stores, entirely in the browser. Live at [shopifypolicy.com](https://shopifypolicy.com).
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
 
