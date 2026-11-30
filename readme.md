@@ -262,6 +262,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
+- [Firecrawl Alexandria: Shopify](https://alexandria.firecrawl.dev/providers/shopify) - Search products across Shopify stores and check variants from AI agents with one Firecrawl API key, via MCP or CLI.
 
 ### Services
 
