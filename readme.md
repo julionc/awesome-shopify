@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [FeedCheck](https://feedcheck.pro) - Browser-local preflight validator for Google Merchant Center (40 rules, including XML parsing, apparel checks, and 2027 500x500 images) and OpenAI Stable product feeds (19 rules), with bulk diff fixes and zero signup.
 
 ## Community
 
