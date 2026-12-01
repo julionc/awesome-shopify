@@ -287,6 +287,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### Utilities
 
+- [Shopify Catalogue Check](https://github.com/defcron/shopify-catalogue-check) - Compare product CSV variants locally before a catalogue migration and flag missing or duplicate variants and changed SKUs.
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
 
