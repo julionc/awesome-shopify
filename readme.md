@@ -127,6 +127,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [Shopify Python API](https://github.com/Shopify/shopify_python_api)
 - [django-shopify-auth](https://github.com/discolabs/django-shopify-auth) - A package for adding Shopify authentication to a Django app.
 - [Django Shopify Webhook](https://github.com/discolabs/django-shopify-webhook) - A package for receiving Shopify Webhooks in Django.
+- [shopify-store-products-apps-analyzer](https://github.com/Amakerc/shopify-store-products-apps-analyzer) - Zero-proxy Python tool & Apify Actor for extracting public Shopify `/products.json` catalogs, pricing/discount/stock KPIs, theme info, and 69+ installed Shopify apps.
 
 ### JavaScript
 
