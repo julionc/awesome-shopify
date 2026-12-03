@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [shopify-store-intelligence-scraper](https://github.com/little7-qaq/shopify-store-intelligence-scraper) - Open-source Shopify storefront analyzer & catalog scraper (SKU pricing bands, 90-day new launches, installed apps/pixels, and public contacts; also available as a free [Apify MCP Actor](https://apify.com/geofix-labs/shopify-store-intelligence-scraper)).
 
 ## Community
 
