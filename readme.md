@@ -240,6 +240,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [gocomet/snippets](https://github.com/gocomet/snippets) - A collection of code snippets, generally for use with Shopify.
 - [oleharch/dawn-sections](https://github.com/oleharch/dawn-sections) - Drop-in sections for Dawn and Online Store 2.0 themes: age gate, sticky add to cart, FAQ, upsell modal, free shipping bar. No apps, no jQuery.
 - [PROPS!](http://props.tools/) - Copy-paste customizable, theme-agnostic* custom liquid sections.
+- [shipbastion/cartverdict-gmc-500px-checklist](https://github.com/shipbastion/cartverdict-gmc-500px-checklist) - MIT Shopify `Product` + `Offer` + `MerchantReturnPolicy` JSON-LD Liquid snippet, zero-dependency Node `500x500px` product image auditor, and 18-point Google Merchant Center pre-flight checklist.
 
 ## Developer Tools
 
