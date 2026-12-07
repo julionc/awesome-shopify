@@ -262,6 +262,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
+- [GMV Open Agent Skills](https://github.com/gmvdotdev/skills) - Read-only, MIT-licensed suite of 28 Agent Skills including Shopify OS 2.0 Liquid sections, store-ops audits, Sidekick prompts, and offline Playwright ad renderers.
 
 ### Services
 
