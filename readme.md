@@ -206,6 +206,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [Shopify app with Next.js and Prisma ORM](https://github.com/kinngh/shopify-nextjs-prisma-app) - Starter template for building embedded Shopify apps using Next.js and Prisma ORM, preconfigured with essential integrations.
 - [Shopify App Vue Template](https://github.com/Mini-Sylar/shopify-app-vue-template) - Create a Shopify App with node and vue 3.
 - [VienDinhCom/next-shopify-storefront](https://github.com/VienDinhCom/next-shopify-storefront) - A shopping cart using TypeScript, Tailwind CSS, Headless UI, Next.js, React.js, Hydrogen, and GraphQL API.
+- [AllRates-Today/allratestoday-shopify](https://github.com/AllRates-Today/allratestoday-shopify) - Theme app extension with two app blocks: a currency converter and a central bank's official exchange rate for one currency pair.
 - [SmallAwesomeShop](https://github.com/JsssCode/SmallAwesomeShop) - An Angular 7 App example using Shopify's Storefront GraphQL API. ⚠️
 - [Next.js App with Session Token](https://github.com/ctrlaltdylan/shopify-session-tokens-nextjs) - An example of a Shopify App powered by Next.js with Session Tokens (no custom server necessary). ⚠️
 - [Vue Storefront 2](https://github.com/vuestorefront/shopify) - Frontend platform for headless commerce. ⚠️
