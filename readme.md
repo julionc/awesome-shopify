@@ -262,6 +262,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
+- [Sprites Shopify MCP server](https://github.com/sprites-ai/shopify-mcp-server) - Hosted remote MCP server for Claude, ChatGPT, Cursor, Codex and Gemini: catalogue SEO, pages and posts, approved first.
 
 ### Services
 
