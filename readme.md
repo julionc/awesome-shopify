@@ -242,6 +242,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [PROPS!](http://props.tools/) - Copy-paste customizable, theme-agnostic* custom liquid sections.
 
 ## Developer Tools
+- [SellersKit](https://sellerskit.online) - 30 free, browser-based e-commerce calculators, 4x6 thermal label cropper, and CSV generators with zero server uploads.
 
 ### CLI Tools
 
