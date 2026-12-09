@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [shopify-oversell-check](https://github.com/suppliermirror/shopify-oversell-check) - Compare a store with a supplier's Shopify store by SKU and list products still for sale that the supplier has sold out.
 
 ## Community
 
