@@ -245,6 +245,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### CLI Tools
 
+- [kinetiq-cutover-scan](https://github.com/kinetiqlabs-ro/kinetiq-cutover-scan) - Scans a Shopify app repo for the 2027 offline-token, ScriptTag and network_access deadlines. Single Node file, no dependencies.
 - [Shopify CLI](https://github.com/Shopify/cli) - CLI to build apps, themes, and hydrogen storefronts for Shopify 🚀. 
 - [Theme Kit](https://github.com/Shopify/themekit) - Shopify theme development command line tool. ⚠️
 - [Theme Check](https://github.com/Shopify/theme-check) - The Ultimate Shopify Theme Linter. ⚠️
