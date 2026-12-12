@@ -235,6 +235,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ## Code Snippets
 
+- [folkkey/shopify-custom-liquid-duty-calculator](https://github.com/folkkey/shopify-custom-liquid-duty-calculator) - Drop-in Custom Liquid snippets and OS 2.0 section for Dawn themes to estimate 2026–2027 US, EU IOSS, UK, and Japan import duties on product and cart pages.
 - [freakdesign/shopify-code-snippets](https://github.com/freakdesign/Shopify-code-snippets) - Shopify Code Snippets examples and tips.
 - [vikrantnegi/shopify-code-snippets](https://github.com/vikrantnegi/shopify-code-snippets) - A compilation of code snippets for Shopify developers.
 - [gocomet/snippets](https://github.com/gocomet/snippets) - A collection of code snippets, generally for use with Shopify.
