@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [Webin Margin Auditor](https://webinstudio-plugins.github.io/webin-studio-products/margin-auditor.html) - Free 100% browser-local Shopify + Stripe net margin, FX fee, VAT, Break-Even ROAS, and multi-SKU CSV profit leak calculator.
 
 ## Community
 
