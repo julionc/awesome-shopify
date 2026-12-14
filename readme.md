@@ -251,6 +251,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### CI/CD & Deployment
 
+- [EAA WCAG Action](https://github.com/limbslayer5/eaa-wcag-action) - Zero-dependency MIT CLI and GitHub Action checking Shopify storefront HTML and live URLs against 14 WCAG 2.2 AA and EU EAA rules with SARIF output.
 - [Shopify Online Store (GitHub Marketplace)](https://github.com/marketplace/shopify-online-store) - Automates Shopify theme deployments from GitHub pushes, streamlining your CI/CD workflow.
 
 ### Editors
