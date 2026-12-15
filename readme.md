@@ -262,6 +262,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
+- [Shopify Variant Watch](https://github.com/danhper/shopify-price-stock-monitor/tree/main/skills/shopify-variant-watch) - Compare two local catalog snapshots by variant ID and flag price changes, restocks and missing rows with an agent skill or CLI.
 
 ### Services
 
