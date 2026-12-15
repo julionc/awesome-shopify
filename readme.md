@@ -246,6 +246,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### CLI Tools
 
 - [Shopify CLI](https://github.com/Shopify/cli) - CLI to build apps, themes, and hydrogen storefronts for Shopify 🚀. 
+- [shopify-jan1-audit](https://github.com/stephanet88/shopify-jan1-audit) - Read-only CLI that checks a Shopify app repository against 2027 platform deadlines: network_access origins, webhook API versions, and expiring offline tokens.
 - [Theme Kit](https://github.com/Shopify/themekit) - Shopify theme development command line tool. ⚠️
 - [Theme Check](https://github.com/Shopify/theme-check) - The Ultimate Shopify Theme Linter. ⚠️
 
