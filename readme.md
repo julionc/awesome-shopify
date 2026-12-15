@@ -251,6 +251,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### CI/CD & Deployment
 
+- [Forthcast Reorder Check Action](https://github.com/Reits0/forthcast-reorder-check-action) - Open-source GitHub Action that checks Shopify inventory CSV exports for stockout risk, days of cover, and reorder quantities in CI.
 - [Shopify Online Store (GitHub Marketplace)](https://github.com/marketplace/shopify-online-store) - Automates Shopify theme deployments from GitHub pushes, streamlining your CI/CD workflow.
 
 ### Editors
