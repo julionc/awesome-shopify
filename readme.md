@@ -252,6 +252,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### CI/CD & Deployment
 
 - [Shopify Online Store (GitHub Marketplace)](https://github.com/marketplace/shopify-online-store) - Automates Shopify theme deployments from GitHub pushes, streamlining your CI/CD workflow.
+- [TouchDrop Direct Mail CSV & Postcode Validator](https://github.com/Reits0/touchdrop-address-validator-action) - GitHub Action by [TouchDrop](https://touchdrop.co/) that validates Shopify and Klaviyo customer address exports across US, UK, AU, and EU postcode formats before direct-mail postcard campaigns.
 
 ### Editors
 
