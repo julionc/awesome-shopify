@@ -272,6 +272,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [Hookdeck](https://hookdeck.com/) - Tool for monitoring, managing and debugging Shopify Webhooks with custom retry logic, alerts, and filtering.
 - [DeployHQ](https://www.deployhq.com/shopify) - Shopify integration in DeployHQ is a great way to streamline the development, review, and deployment of your store themes.
 - [ShopSavvy](https://github.com/shopsavvy/shopify-shopsavvy) - Shopify app for competitor price monitoring and real-time price comparison across thousands of retailers.
+- [PackOpt](https://packopt.xyz) - Pure-Rust 3D cartonization, 2027 UPS/FedEx DIM-weight & USPS Cubic split optimization API + 8-tool Remote MCP server (`https://packopt.xyz/mcp`) for Shopify checkout rates, box-fleet audits, and EU PPWR compliance. [GitHub](https://github.com/bittee/packopt-mcp)
 
 ### Browser Extensions
 
