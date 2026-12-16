@@ -287,6 +287,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### Utilities
 
+- [Kit Shopify Variant Inventory Policy Checker](https://kit.chcbz.net/tools/shopify-variant-inventory-policy-readback/) - Check Shopify inventory policies against an approved plan and compare Admin GraphQL and Ajax availability by variant ID in the browser.
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
 
