@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [Onyxcine Catalog](https://onyxcine.com/catalog) - Browser-side Shopify product CSV validator, pre-flight schema checker, and catalog diff tool.
 
 ## Community
 
