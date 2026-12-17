@@ -262,6 +262,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
+- [Vertrilab Web Audit MCP](https://github.com/openfield-liam/vertrilab-web-audit-mcp) - Open-source (MIT) Model Context Protocol server and CLI for auditing Shopify product pages for render-blocking scripts, HTML weight, missing image dimensions, and mobile CTA issues.
 
 ### Services
 
