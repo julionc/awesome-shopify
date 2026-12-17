@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [Shopify XRechnung & ScriptTag Guard](https://github.com/xiaomo945/shopify-xrechnung-scripttag-app) - Zero-bloat MIT Shopify Embedded App generating German XRechnung 3.0 EN 16931 UBL XML and auditing March-2027 deprecated ScriptTags.
 
 ## Community
 
