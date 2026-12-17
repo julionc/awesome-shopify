@@ -246,6 +246,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### CLI Tools
 
 - [Shopify CLI](https://github.com/Shopify/cli) - CLI to build apps, themes, and hydrogen storefronts for Shopify 🚀. 
+- [Sidecart](https://github.com/tao-clstr/sidecart) - Open-source CLI that replaces Shopify's checkout payment step with Whop through a Cloudflare Worker, with Meta Conversions API events and one-command rollback.
 - [Theme Kit](https://github.com/Shopify/themekit) - Shopify theme development command line tool. ⚠️
 - [Theme Check](https://github.com/Shopify/theme-check) - The Ultimate Shopify Theme Linter. ⚠️
 
