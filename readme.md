@@ -239,6 +239,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [vikrantnegi/shopify-code-snippets](https://github.com/vikrantnegi/shopify-code-snippets) - A compilation of code snippets for Shopify developers.
 - [gocomet/snippets](https://github.com/gocomet/snippets) - A collection of code snippets, generally for use with Shopify.
 - [oleharch/dawn-sections](https://github.com/oleharch/dawn-sections) - Drop-in sections for Dawn and Online Store 2.0 themes: age gate, sticky add to cart, FAQ, upsell modal, free shipping bar. No apps, no jQuery.
+- [PastLiiight/shopify-cny-2027-guard](https://github.com/PastLiiight/shopify-cny-2027-guard) - Date-driven Shopify Online Store 2.0 Liquid banner, tag-scoped PDP dispatch snippet, and Python stdlib readiness CLI for 2027 Lunar New Year fulfillment schedules.
 - [PROPS!](http://props.tools/) - Copy-paste customizable, theme-agnostic* custom liquid sections.
 
 ## Developer Tools
