@@ -130,6 +130,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### JavaScript
 
+- [FormFlex Compatible](https://formflex.dev/compatible/) - JavaScript SDK for merchant-editable forms in Shopify apps, with offline validation and TypeScript declarations. [Source code](https://github.com/BiyoNoteStudio/formflex-compatible).
 - [Shopify API and app tools for JavaScript](https://github.com/Shopify/shopify-app-js)
 - [js-buy-sdk](https://github.com/Shopify/js-buy-sdk) - Shopify JavaScript Buy SDK. (Check Cart API ⚠️)
 - [shopify-api-node](https://github.com/MONEI/Shopify-api-node) - Node.js Shopify connector.
