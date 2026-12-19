@@ -262,6 +262,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
+- [shopify-support-triage-mcp](https://github.com/qordjr2037-ctrl/shopify-support-triage-mcp) - Zero-dependency open-source MCP server and browser auditor for Shopify support ticket triage, policy-compliant reply drafting, and WISMO SLA checks.
 
 ### Services
 
