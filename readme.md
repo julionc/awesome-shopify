@@ -262,6 +262,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
+- [AI-Search (/llms.txt, JSON-LD) SEO Auditor & E-Commerce CSV MCP](https://github.com/thanvantuan/llms-txt-seo-auditor) - Zero-dependency (MIT) CLI, GitHub Action, and zero-auth Streamable HTTP MCP server for auditing storefront AI-Search readiness (`/llms.txt`, `GPTBot`/`ClaudeBot` `robots.txt`, Schema.org JSON-LD, `<sitemapindex>`, WAF 403 detection) and marketplace settlement CSV margins.
 
 ### Services
 
