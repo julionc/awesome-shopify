@@ -272,6 +272,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [Hookdeck](https://hookdeck.com/) - Tool for monitoring, managing and debugging Shopify Webhooks with custom retry logic, alerts, and filtering.
 - [DeployHQ](https://www.deployhq.com/shopify) - Shopify integration in DeployHQ is a great way to streamline the development, review, and deployment of your store themes.
 - [ShopSavvy](https://github.com/shopsavvy/shopify-shopsavvy) - Shopify app for competitor price monitoring and real-time price comparison across thousands of retailers.
+- [FeedRescue](https://feedrescue.hostpilote.com/?ref=gh-awesome-shopify) - Free diagnosis of product feed errors (missing GTIN, price, availability, image) before they reach Google Merchant Center, with a paid repaired export.
 
 ### Browser Extensions
 
