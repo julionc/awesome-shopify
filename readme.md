@@ -262,6 +262,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
+- [Shopify App-Gap Lead Qualifier](https://github.com/krisx88/shopify-app-gap-lead-qualifier) - Pure-HTTP Online Store 2.0 app-stack detector and MCP server for auditing public Shopify storefronts.
 
 ### Services
 
