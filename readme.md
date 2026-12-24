@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [Shopify Store & Product Pricing Intelligence Extractor](https://github.com/kentsmallt/apify-shopify-store-intel) - MIT-licensed zero-browser Python tool and Apify Actor for extracting Shopify storefront metadata, product pricing distributions, discount depth, theme, and installed app signals.
 
 ## Community
 
