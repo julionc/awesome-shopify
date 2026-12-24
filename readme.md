@@ -91,6 +91,7 @@
 
 ### Others
 
+- [Shopify OS 2.0 Section Specs](https://github.com/DONJELESEIN/shopify-os2-section-specs-2026) - Open CC0-1.0 JSON and CSV engineering specifications for Shopify Online Store 2.0 sections covering Core Web Vitals budgets, accessibility criteria, and Liquid schema constraints.
 - [Shopify UI Extensions](https://github.com/Shopify/ui-extensions) – Repo for the public definition of Shopify’s UI extension APIs. Developers use this to build strongly-typed UI extensions for Shopify surfaces. 🧰
 - [Shopify Vite](https://github.com/barrel/shopify-vite) - Modern frontend tooling for Shopify theme development using Vite for a best-in-class DX.
 
