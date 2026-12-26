@@ -287,6 +287,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### Utilities
 
+- [Shopify DTC Tech Stack 2026](https://github.com/noy23777/shopify-dtc-tech-stack-2026) - Open-source 2026 empirical tech-stack and app penetration benchmark of 998 live Shopify DTC stores (CSV, benchmark tables, and methodology).
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
 
