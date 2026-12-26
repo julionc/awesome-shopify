@@ -262,7 +262,8 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
-
+- [Shopify & GMC Feed/Schema Auditor](https://apify.com/hadj_studio/shopify-gmc-feed-schema-auditor) - Automated Shopify & Google Merchant Center (GMC) SEO, GTIN, price/schema mismatch, and policy-risk auditor available as a live Apify Actor and Remote MCP Server ([GitHub](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit)).
+- 
 ### Services
 
 - [mock.shop](https://mock.shop) - Public Storefront API backed by 100+ fictional stores, for building and testing storefronts and agents without a Shopify store or token. Store directory at [mock.shop/llms.txt](https://mock.shop/llms.txt).
