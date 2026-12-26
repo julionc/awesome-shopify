@@ -287,6 +287,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### Utilities
 
+- [shopify-function-tester](https://github.com/Rabin-p/shopify-function-tester) - Catch Shopify Functions that go over the instruction limit or have an input query Shopify would reject, before you deploy. A CLI check plus Vitest and Jest matchers.
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
 
