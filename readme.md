@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [shopify-cro-audit-cli-lite](https://github.com/WooodHead/shopify-cro-audit-cli-lite) - Zero-dependency Python 3 CLIs for auditing Shopify storefront HTML conversion readiness and sizing A/B test revenue lift.
 
 ## Community
 
