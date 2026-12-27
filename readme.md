@@ -240,6 +240,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [gocomet/snippets](https://github.com/gocomet/snippets) - A collection of code snippets, generally for use with Shopify.
 - [oleharch/dawn-sections](https://github.com/oleharch/dawn-sections) - Drop-in sections for Dawn and Online Store 2.0 themes: age gate, sticky add to cart, FAQ, upsell modal, free shipping bar. No apps, no jQuery.
 - [PROPS!](http://props.tools/) - Copy-paste customizable, theme-agnostic* custom liquid sections.
+- [elementshubshop-cell/free-shopify-elements](https://github.com/elementshubshop-cell/free-shopify-elements) - 10 free standalone Shopify Liquid elements with theme editor settings, MIT licensed.
 
 ## Developer Tools
 
