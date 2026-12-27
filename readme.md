@@ -275,6 +275,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### Browser Extensions
 
+- [DropGuard](https://dropguard.pages.dev/shopify-theme-detector/) - Free Shopify theme detector, USPTO & Illinois TRO trademark checker, and 1688 profit margin & break-even ROAS tool (Web + Chrome extension).
 - [Shopify Theme Inspector for Chrome](https://chrome.google.com/webstore/detail/shopify-theme-inspector-f/fndnankcflemoafdeboboehphmiijkgp) - Profile and debug Liquid template on your Shopify store.
 - [Shopify App Detector](https://chrome.google.com/webstore/detail/shopify-app-detector-by-f/lhfdhjladfcmghahdbcmlceajdlbkale) - Detect which apps and what theme a Shopify store is using. [GitHub](https://github.com/feracommerce/shopify_app_detector)
 - [Shopify Theme Wizard](https://chrome.google.com/webstore/detail/shopify-app-detector-by-e/fhkelfkhcaokghlkckfgjoejhanelped) - Detect which theme a Shopify store is using.
