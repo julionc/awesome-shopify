@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [shopify-scripttag-check](https://github.com/DmitruNS/shopify-scripttag-check) - Lists the script tags a storefront still loads, or where an app's code still creates them, before Shopify stops loading script tags on March 1, 2027.
 
 ## Community
 
