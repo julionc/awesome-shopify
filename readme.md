@@ -218,6 +218,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### Python Examples
 
 - [shopify_django_app](https://github.com/shopify/shopify_django_app) - Shopify Django App Example.
+- [DamageGate](https://github.com/fstandhartinger/returnguard) - Open-source Python FastAPI Shopify damage-photo webhook gate & returns CSV defect auditor (EU-TEE zero-retention).
 
 ### Ruby Examples
 
