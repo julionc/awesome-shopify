@@ -262,6 +262,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
+- [Shelfwright](https://github.com/operatorkitshq/shelfwright) - Open-source checker that tells whether ChatGPT Shopping and Perplexity can read a Shopify store (AI-bot robots.txt rules, Product schema, GTIN, llms.txt).
 
 ### Services
 
