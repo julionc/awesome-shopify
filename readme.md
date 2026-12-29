@@ -289,6 +289,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
+- [Shopify Translation Check](https://github.com/huanghe0932-rgb/superstorm-skills/tree/main/skills/shopify-translation-check) - Check Shopify translation CSVs for missing rows, conflicting values, and changes to source text by locale and market before import.
 
 ## Community
 
