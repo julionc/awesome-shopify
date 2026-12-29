@@ -262,6 +262,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### AI tools
 
 - [Agent plugins/extensions for CLIs and IDEs](https://github.com/shopify/shopify-ai-toolkit)
+- [ai-search-json-ld-templates](https://github.com/verpeak/ai-search-json-ld-templates) - MIT starter templates for Shopify `agents.md.liquid`, Product/Offer JSON-LD, RFC 9309 `robots.txt` rules for AI crawlers, `/llms.txt`, and `/pricing.md`.
 
 ### Services
 
