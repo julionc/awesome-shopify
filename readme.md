@@ -246,6 +246,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### CLI Tools
 
 - [Shopify CLI](https://github.com/Shopify/cli) - CLI to build apps, themes, and hydrogen storefronts for Shopify 🚀. 
+- [Shopify CSV Preflight](https://github.com/ww1049282751/shopify-csv-preflight) - Zero-dependency CLI validator for Shopify supplier CSVs that catches Excel `1.23E+11` barcode corruption, stripped leading zeros, `$0.00` prices, duplicate SKUs, UTF-8 BOM, and formula injection.
 - [Theme Kit](https://github.com/Shopify/themekit) - Shopify theme development command line tool. ⚠️
 - [Theme Check](https://github.com/Shopify/theme-check) - The Ultimate Shopify Theme Linter. ⚠️
 
