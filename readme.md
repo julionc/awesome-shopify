@@ -287,6 +287,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### Utilities
 
+- [BFSG & WCAG 2.2 AA Shopify Overlay Benchmark 2027](https://github.com/Liebreich-Software/bfsg-shopify-overlay-benchmark-2027) - Open CC-BY-4.0 Ed25519-signed dataset auditing 100 German D2C and Shopify storefronts for WCAG 2.2 AA, theme fingerprints, and accessibility overlays.
 - [Shopify Product CSVs](https://github.com/shopifypartners/product-csvs) - Get your Shopify development stores started with great product data.
 - [Shopify Product CSVs and Images](https://github.com/shopifypartners/shopify-product-csvs-and-images) - Get your Shopify development stores started with great product data.
 
