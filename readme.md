@@ -251,6 +251,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### CI/CD & Deployment
 
+- [ScriptTag Rescue](https://github.com/Liebreich-Software/shopify-scripttag-rescue) - Apache-2.0 scanner, GitHub Action, and consent-gated Customer Events Web Pixel templates for migrating legacy Shopify ScriptTags ahead of the March 1, 2027 cutoff.
 - [Shopify Online Store (GitHub Marketplace)](https://github.com/marketplace/shopify-online-store) - Automates Shopify theme deployments from GitHub pushes, streamlining your CI/CD workflow.
 
 ### Editors
