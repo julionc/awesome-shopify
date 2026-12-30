@@ -248,6 +248,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [Shopify CLI](https://github.com/Shopify/cli) - CLI to build apps, themes, and hydrogen storefronts for Shopify 🚀. 
 - [Theme Kit](https://github.com/Shopify/themekit) - Shopify theme development command line tool. ⚠️
 - [Theme Check](https://github.com/Shopify/theme-check) - The Ultimate Shopify Theme Linter. ⚠️
+- [eu-packaging-epr-toolkit](https://github.com/ww1049282751/eu-packaging-epr-toolkit) - Zero-dependency MIT-licensed Node.js & Python CLI plus 5 open JSON datasets (EU 97/129/EC material codes, Germany ZSVR LUCID 8 categories, EU-27 EPR thresholds, PPWR milestones) for calculating packaging weights from Shopify order CSVs.
 
 ### CI/CD & Deployment
 
