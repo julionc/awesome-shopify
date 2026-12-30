@@ -248,6 +248,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [Shopify CLI](https://github.com/Shopify/cli) - CLI to build apps, themes, and hydrogen storefronts for Shopify 🚀. 
 - [Theme Kit](https://github.com/Shopify/themekit) - Shopify theme development command line tool. ⚠️
 - [Theme Check](https://github.com/Shopify/theme-check) - The Ultimate Shopify Theme Linter. ⚠️
+- [us-tariff-invoice-auditor](https://github.com/ww1049282751/us-tariff-invoice-auditor) - Zero-dependency MIT CLI for reconciling Shopify Orders CSV exports against DHL/FedEx/UPS duty and tax invoices.
 
 ### CI/CD & Deployment
 
