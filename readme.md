@@ -248,6 +248,7 @@ You can use official Shopify libraries or any of the third party libraries below
 - [Shopify CLI](https://github.com/Shopify/cli) - CLI to build apps, themes, and hydrogen storefronts for Shopify 🚀. 
 - [Theme Kit](https://github.com/Shopify/themekit) - Shopify theme development command line tool. ⚠️
 - [Theme Check](https://github.com/Shopify/theme-check) - The Ultimate Shopify Theme Linter. ⚠️
+- [meta-ad-library-brief-kit](https://github.com/ww1049282751/meta-ad-library-brief-kit) - Zero-dependency offline CLI for Shopify & DTC teams to unwrap Meta Ad Library redirects and convert CSV/JSON exports into Markdown & Notion creative briefs.
 
 ### CI/CD & Deployment
 
