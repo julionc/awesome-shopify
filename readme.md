@@ -246,6 +246,7 @@ You can use official Shopify libraries or any of the third party libraries below
 ### CLI Tools
 
 - [Shopify CLI](https://github.com/Shopify/cli) - CLI to build apps, themes, and hydrogen storefronts for Shopify 🚀. 
+- [shopify-scripttag-audit](https://github.com/carthagesys/shopify-scripttag-audit) - Zero-dependency Node.js CLI that passively audits Shopify storefronts for legacy `asyncLoad` ScriptTags ahead of the March 1, 2027 shutdown across 56 mapped vendors (JSON/CSV/MD/PDF reports).
 - [Theme Kit](https://github.com/Shopify/themekit) - Shopify theme development command line tool. ⚠️
 - [Theme Check](https://github.com/Shopify/theme-check) - The Ultimate Shopify Theme Linter. ⚠️
 
