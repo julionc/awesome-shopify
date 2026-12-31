@@ -253,6 +253,8 @@ You can use official Shopify libraries or any of the third party libraries below
 
 - [Shopify Online Store (GitHub Marketplace)](https://github.com/marketplace/shopify-online-store) - Automates Shopify theme deployments from GitHub pushes, streamlining your CI/CD workflow.
 
+- [ecommerce-image-compliance-linter](https://github.com/keblezhu-eng/ecommerce-image-compliance-linter) - Open-source MIT Python CLI & GitHub Action auditing Shopify WebP Core Web Vitals (`<140KB`), Google Merchant Center `500×500px` resolution cutoffs, and marketplace `#FFFFFF` image specs.
+
 ### Editors
 
 - [Shopify Liquid for VS Code](https://marketplace.visualstudio.com/items?itemName=Shopify.theme-check-vscode)
