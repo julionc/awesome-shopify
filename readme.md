@@ -275,6 +275,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### Browser Extensions
 
+- [ShopLens](https://chromewebstore.google.com/detail/oomphmdhdkafhclnhgkgccieopjcahbj) - 100% local Chrome extension to inspect Shopify themes, 65+ installed apps and ad pixels, best sellers, and catalog exports. [Open-Source Reference](https://github.com/yanfuh199-hash/shopify-store-inspector-checklist)
 - [Shopify Theme Inspector for Chrome](https://chrome.google.com/webstore/detail/shopify-theme-inspector-f/fndnankcflemoafdeboboehphmiijkgp) - Profile and debug Liquid template on your Shopify store.
 - [Shopify App Detector](https://chrome.google.com/webstore/detail/shopify-app-detector-by-f/lhfdhjladfcmghahdbcmlceajdlbkale) - Detect which apps and what theme a Shopify store is using. [GitHub](https://github.com/feracommerce/shopify_app_detector)
 - [Shopify Theme Wizard](https://chrome.google.com/webstore/detail/shopify-app-detector-by-e/fhkelfkhcaokghlkckfgjoejhanelped) - Detect which theme a Shopify store is using.
