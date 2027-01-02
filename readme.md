@@ -197,6 +197,7 @@ You can use official Shopify libraries or any of the third party libraries below
 
 ### JavaScript Examples
 
+- [Bulk Sync](https://github.com/oleksandr-khrystenko/shopify-bulk-sync) - App that updates prices and stock from a CSV file with bulk operations, with a preview before anything changes. Built with TypeScript, React Router and Prisma.
 - [Shopify App Node](https://github.com/Shopify/shopify-app-template-node) - Boilerplate to create an embedded Shopify app made with Node, Next.js, Shopify-koa-auth, Polaris, and App Bridge React :sunny:.
 - [Shopify App Template Remix](https://github.com/Shopify/shopify-app-template-remix) - A template for building a Shopify app using the Remix framework.
 - [Product Reviews Sample App](https://github.com/Shopify/product-reviews-sample-app) - Sample app was built as a reference for how Shopify Developer tools can be used together to create a fully functional application.
